@@ -1,0 +1,22 @@
+---
+layout: base.njk
+permalink: /publications/
+title: Publications
+description: Research articles, conference papers and book chapters by Dr. Syed Shams Ahmad Rizvi.
+---
+<section class="pagehead"><div class="wrap"><h1>Publications</h1><p>Research articles, conference papers and book chapters</p></div></section>
+<div class="wrap">
+<p class="lead">Full and up-to-date lists: <a href="{{ site.scholar }}">Google Scholar</a> &middot; <a href="{{ site.orcid }}">ORCID</a> &middot; <a href="{{ '/CV_Rizvi.pdf' | url }}">CV (PDF)</a></p>
+{%- set groups = [["article", "Research articles"], ["conference", "Conference papers"], ["chapter", "Book chapters"]] %}
+{%- for g in groups %}
+{%- set list = publications.items | ofType(g[0]) %}
+{%- if list | length %}
+<h2>{{ g[1] }}</h2>
+<ul class="pubs">
+  {%- for p in list %}
+  <li><span class="yr">{{ p.year }}</span><div>{{ p.authors | authors | safe }}{% if not p.authors.endsWith('.') %}.{% endif %} <strong>{{ p.title }}</strong> <em>{{ p.venue }}</em>{% if p.status %} ({{ p.status }}){% endif %}. {% if p.doi %}<a href="https://doi.org/{{ p.doi }}">DOI</a>{% endif %}</div></li>
+  {%- endfor %}
+</ul>
+{%- endif %}
+{%- endfor %}
+</div>

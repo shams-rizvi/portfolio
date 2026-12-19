@@ -1,0 +1,18 @@
+---
+layout: base.njk
+permalink: /projects/
+title: Projects
+description: Funded and ongoing research projects.
+---
+<section class="pagehead"><div class="wrap"><h1>Projects</h1><p>Funded and ongoing projects</p></div></section>
+<div class="wrap">
+{% if projects.items | length %}
+<section>
+  <table class="tl">
+    {%- for p in projects.items %}
+    <tr><td>{{ p.period }}</td><td><strong>{{ p.title }}</strong>{% if p.funder %}<br><em>{{ p.funder }}</em>{% endif %}{% if p.description %}<br>{{ p.description }}{% endif %}</td></tr>
+    {%- endfor %}
+  </table>
+</section>
+{% else %}<p class="empty">Projects will be listed here soon.</p>{% endif %}
+</div>

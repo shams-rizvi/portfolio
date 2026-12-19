@@ -1,0 +1,22 @@
+---
+layout: base.njk
+permalink: /contact/
+title: Contact
+description: Contact details for collaboration, research or student queries.
+---
+<section class="pagehead"><div class="wrap"><h1>Contact</h1><p>Get in touch for collaboration, research or student queries</p></div></section>
+<div class="wrap two-col">
+<div>
+  <h2>Reach me</h2>
+  <p><strong>Email</strong>{% for e in site.emails %}<br><a href="mailto:{{ e }}">{{ e }}</a>{% endfor %}</p>
+  <p><strong>Address</strong><br>{{ site.address | lines | safe }}</p>
+  <h3>Profiles</h3>
+  <ul class="plain">
+    <li><a href="{{ site.orcid }}">ORCID: {{ site.orcid_id }}</a></li>
+    <li><a href="{{ site.scholar }}">Google Scholar</a></li>
+    <li><a href="{{ site.linkedin }}">LinkedIn</a></li>
+  </ul>
+  <p><a class="btn" href="{{ '/CV_Rizvi.pdf' | url }}">Download CV (PDF)</a></p>
+</div>
+<aside><div class="card"><img src="{{ '/images/granite-dyke.jpg' | url }}" alt="Dr. Rizvi standing on granite outcrop"></div></aside>
+</div>

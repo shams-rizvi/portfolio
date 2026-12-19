@@ -1,0 +1,23 @@
+{
+  "name": "Dr. Syed Shams Ahmad Rizvi",
+  "tagline": "Geosciences · Remote Sensing · Hydrogeology",
+  "description": "Geoscientist working on hyperspectral remote sensing, mineral exploration and hydrogeology.",
+  "footer": "Project Scientist-I, Geosciences Group, National Remote Sensing Centre, ISRO, Balanagar, Hyderabad",
+  "scholar": "https://scholar.google.com/citations?user=iLVI8TUAAAAJ&hl=en",
+  "orcid": "https://orcid.org/0000-0002-0441-5030",
+  "orcid_id": "0000-0002-0441-5030",
+  "linkedin": "https://www.linkedin.com/in/dr-syed-shams-rizvi-699454252/",
+  "emails": ["shamsrizviamu@gmail.com", "shamsrizvicuk@gmail.com"],
+  "address": "Geosciences Group, National Remote Sensing Centre\nDepartment of Space, Indian Space Research Organisation (ISRO)\nBalanagar, Hyderabad, India",
+  "menu": [
+    {"url": "/", "label": "Home"},
+    {"url": "/about/", "label": "About"},
+    {"url": "/academics/", "label": "Academics"},
+    {"url": "/fieldwork/", "label": "Geological Field Work"},
+    {"url": "/research/", "label": "Research"},
+    {"url": "/publications/", "label": "Publications"},
+    {"url": "/projects/", "label": "Projects"},
+    {"url": "/students/", "label": "Students & Collaborations"},
+    {"url": "/contact/", "label": "Contact"}
+  ]
+}

@@ -1,0 +1,26 @@
+---
+layout: base.njk
+permalink: /research/
+title: Research
+description: Hyperspectral exploration, hydrogeology, geophysics and geospatial studies.
+---
+<section class="pagehead"><div class="wrap"><h1>Research</h1><p>Hyperspectral exploration, hydrogeology and geospatial studies</p></div></section>
+<div class="wrap">
+{%- for f in research.features %}
+<section class="feature{% if loop.index0 % 2 == 1 %} rev{% endif %}">
+  <img src="{{ f.image | url }}" alt="{{ f.alt }}">
+  <div>
+    <span class="tag">{{ f.tag }}</span>
+    <h2>{{ f.title }}</h2>
+    <p>{{ f.text }}</p>
+  </div>
+</section>
+{%- endfor %}
+
+<section>
+  <h2>Other themes</h2>
+  <ul class="cols">
+    {%- for t in research.themes %}<li>{{ t.text }}</li>{% endfor %}
+  </ul>
+</section>
+</div>

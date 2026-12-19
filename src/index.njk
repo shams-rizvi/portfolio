@@ -1,0 +1,45 @@
+---
+layout: base.njk
+permalink: /
+description: Geoscientist working on hyperspectral remote sensing, mineral exploration and hydrogeology.
+---
+<section class="hero" style="background-image:linear-gradient(rgba(10,30,40,.55),rgba(10,30,40,.55)),url('{{ '/images/fieldwork-viewpoint.jpg' | url }}');background-position:center 40%">
+  <div class="wrap"><h1>{{ home.hero_title }}</h1><p>{{ home.hero_text }}</p></div>
+</section>
+<div class="wrap">
+<section class="intro">
+  <div>
+    <h2>Welcome</h2>
+    {{ home.intro | md | safe }}
+    <p><a class="btn" href="{{ '/about/' | url }}">More about me</a> <a class="btn ghost" href="{{ '/CV_Rizvi.pdf' | url }}">Download CV (PDF)</a></p>
+  </div>
+  <aside class="card profile">
+    <img src="{{ '/images/uav-hyperspectral.jpg' | url }}" alt="Dr. Rizvi in the field with a UAV hyperspectral system">
+    <h3>Profile</h3>
+    <ul class="plain">
+      {%- for p in home.profile %}<li><strong>{{ p.label }}</strong> {{ p.text }}</li>{% endfor %}
+    </ul>
+    <p class="links"><a href="{{ site.orcid }}">ORCID</a> &middot; <a href="{{ site.scholar }}">Google Scholar</a> &middot; <a href="{{ site.linkedin }}">LinkedIn</a></p>
+  </aside>
+</section>
+
+<section>
+  <h2>Research Areas</h2>
+  <div class="grid3">
+    {%- for a in home.areas %}
+    <div class="card"><h3>{{ a.title }}</h3><p>{{ a.text }}</p></div>
+    {%- endfor %}
+  </div>
+</section>
+
+{% if news.items | length %}
+<section>
+  <h2>Latest</h2>
+  <ul class="news">
+    {%- for n in news.items %}
+    <li><span class="date">{{ n.date }}</span> {{ n.text | mdi | safe }}</li>
+    {%- endfor %}
+  </ul>
+</section>
+{% endif %}
+</div>

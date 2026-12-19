@@ -1,0 +1,7 @@
+node_modules/
+_site/
+.DS_Store
+photos/
+site/
+resources.txt
+/CV_Rizvi.pdf

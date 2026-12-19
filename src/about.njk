@@ -1,0 +1,48 @@
+---
+layout: base.njk
+permalink: /about/
+title: About
+description: Background, education and experience of Dr. Syed Shams Ahmad Rizvi, geoscientist at NRSC-ISRO.
+---
+<section class="pagehead"><div class="wrap"><h1>About</h1><p>Background, education and experience</p></div></section>
+<div class="wrap two-col">
+<div>
+  <h2>{{ site.name }}</h2>
+  {{ about.intro | md | safe }}
+
+  <h3>Education</h3>
+  <table class="tl">
+    {%- for e in education.items %}
+    <tr><td>{{ e.when }}</td><td><strong>{{ e.title }}</strong><br>{{ e.place }}</td></tr>
+    {%- endfor %}
+  </table>
+
+  <h3>Experience</h3>
+  <table class="tl">
+    {%- for e in experience.items %}
+    <tr><td>{{ e.when }}</td><td><strong>{{ e.title }}</strong>, {{ e.place }}{% if e.details %}<br>{{ e.details }}{% endif %}</td></tr>
+    {%- endfor %}
+  </table>
+</div>
+<aside>
+  <div class="card"><img src="{{ about.photo | url }}" alt="{{ about.photo_alt }}"><p class="cap">{{ about.photo_caption }}</p></div>
+  <div class="card">
+    <h3>Skills</h3>
+    <p><strong>Field &amp; project:</strong> {{ about.skills_field }}</p>
+    <p><strong>Software:</strong> {{ about.skills_software }}</p>
+    <p><strong>Languages:</strong> {{ about.skills_languages }}</p>
+  </div>
+  <div class="card">
+    <h3>Awards &amp; Achievements</h3>
+    <ul class="plain">
+      {%- for a in awards.items %}<li>{{ a.text | mdi | safe }}</li>{% endfor %}
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Training</h3>
+    <ul class="plain">
+      {%- for t in training.items %}<li>{{ t.title }}, {{ t.details }}</li>{% endfor %}
+    </ul>
+  </div>
+</aside>
+</div>

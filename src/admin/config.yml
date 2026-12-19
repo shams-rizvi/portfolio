@@ -1,0 +1,243 @@
+# Sveltia CMS configuration. Edit content through /admin on the live site.
+backend:
+  name: github
+  repo: shams-rizvi/portfolio
+  branch: main
+  # base_url: https://YOUR-OAUTH-WORKER.workers.dev   # TODO: only if using the "Login with GitHub" button (see README)
+
+media_folder: src/images
+public_folder: /images
+
+site_url: /
+display_url: /
+
+collections:
+  - label: Pages and lists
+    name: content
+    files:
+      - label: Home page
+        name: home
+        file: src/_data/home.json
+        format: json
+        fields:
+          - {label: "Hero title", name: hero_title, widget: string}
+          - {label: "Hero subtitle", name: hero_text, widget: text}
+          - {label: "Welcome text", name: intro, widget: markdown, hint: "Leave a blank line between paragraphs."}
+          - label: Profile box
+            name: profile
+            widget: list
+            summary: "{{label}}: {{text}}"
+            fields:
+              - {label: "Label", name: label, widget: string}
+              - {label: "Text", name: text, widget: string}
+          - label: Research area cards
+            name: areas
+            widget: list
+            summary: "{{title}}"
+            fields:
+              - {label: "Title", name: title, widget: string}
+              - {label: "Text", name: text, widget: text}
+      - label: News (Latest)
+        name: news
+        file: src/_data/news.json
+        format: json
+        fields:
+          - label: News items
+            name: items
+            widget: list
+            summary: "{{date}}: {{text}}"
+            fields:
+              - {label: "Date (e.g. Sep 2026)", name: date, widget: string}
+              - {label: "Text", name: text, widget: markdown}
+      - label: Publications
+        name: publications
+        file: src/_data/publications.json
+        format: json
+        fields:
+          - label: Publications
+            name: items
+            widget: list
+            summary: "{{year}} {{title}}"
+            fields:
+              - {label: "Year", name: year, widget: number, value_type: int}
+              - {label: "Type", name: type, widget: select, options: [{label: Research article, value: article}, {label: Conference paper, value: conference}, {label: Book chapter, value: chapter}]}
+              - {label: "Authors (write the professor as: Syed Shams Rizvi)", name: authors, widget: text}
+              - {label: "Title", name: title, widget: text}
+              - {label: "Journal / book / conference", name: venue, widget: text}
+              - {label: "DOI (only the part after doi.org/, optional)", name: doi, widget: string, required: false}
+              - {label: "Status (e.g. in press, optional)", name: status, widget: string, required: false}
+      - label: About page
+        name: about
+        file: src/_data/about.json
+        format: json
+        fields:
+          - {label: "Introduction", name: intro, widget: markdown}
+          - {label: "Photo", name: photo, widget: image}
+          - {label: "Photo description (for screen readers)", name: photo_alt, widget: string}
+          - {label: "Photo caption", name: photo_caption, widget: string}
+          - {label: "Skills - field and project", name: skills_field, widget: text}
+          - {label: "Skills - software", name: skills_software, widget: text}
+          - {label: "Languages", name: skills_languages, widget: string}
+      - label: Education
+        name: education
+        file: src/_data/education.json
+        format: json
+        fields:
+          - label: Education
+            name: items
+            widget: list
+            summary: "{{when}} {{title}}"
+            fields:
+              - {label: "Year", name: when, widget: string}
+              - {label: "Degree", name: title, widget: string}
+              - {label: "University", name: place, widget: string}
+      - label: Experience
+        name: experience
+        file: src/_data/experience.json
+        format: json
+        fields:
+          - label: Experience
+            name: items
+            widget: list
+            summary: "{{when}} {{title}}"
+            fields:
+              - {label: "Period", name: when, widget: string}
+              - {label: "Position", name: title, widget: string}
+              - {label: "Institution", name: place, widget: string}
+              - {label: "Details", name: details, widget: text, required: false}
+              - {label: "Show under Teaching on the Academics page", name: teaching, widget: boolean, default: false}
+      - label: Courses taught
+        name: courses
+        file: src/_data/courses.json
+        format: json
+        fields:
+          - label: Courses
+            name: items
+            widget: list
+            summary: "{{text}}"
+            fields:
+              - {label: "Course", name: text, widget: string}
+      - label: Training programmes
+        name: training
+        file: src/_data/training.json
+        format: json
+        fields:
+          - label: Training
+            name: items
+            widget: list
+            summary: "{{title}}"
+            fields:
+              - {label: "Programme", name: title, widget: string}
+              - {label: "Where and when", name: details, widget: text}
+      - label: Awards, talks and membership
+        name: awards
+        file: src/_data/awards.json
+        format: json
+        fields:
+          - label: Awards
+            name: items
+            widget: list
+            summary: "{{text}}"
+            fields:
+              - {label: "Text", name: text, widget: markdown, hint: "Use **bold** for the heading part, *italics* for titles."}
+      - label: Research page
+        name: research
+        file: src/_data/research.json
+        format: json
+        fields:
+          - label: Featured research
+            name: features
+            widget: list
+            summary: "{{title}}"
+            fields:
+              - {label: "Tag (e.g. Current)", name: tag, widget: string}
+              - {label: "Title", name: title, widget: string}
+              - {label: "Image", name: image, widget: image}
+              - {label: "Image description", name: alt, widget: string}
+              - {label: "Text", name: text, widget: text}
+          - label: Other themes
+            name: themes
+            widget: list
+            summary: "{{text}}"
+            fields:
+              - {label: "Theme", name: text, widget: string}
+      - label: "Field work: expertise"
+        name: expertise
+        file: src/_data/expertise.json
+        format: json
+        fields:
+          - label: Expertise
+            name: items
+            widget: list
+            summary: "{{text}}"
+            fields:
+              - {label: "Item", name: text, widget: string}
+      - label: "Field work: photos"
+        name: photos
+        file: src/_data/photos.json
+        format: json
+        fields:
+          - label: Photos
+            name: items
+            widget: list
+            summary: "{{caption}}"
+            fields:
+              - {label: "Photo", name: image, widget: image}
+              - {label: "Caption", name: caption, widget: string}
+      - label: "Field work: campaigns"
+        name: campaigns
+        file: src/_data/campaigns.json
+        format: json
+        fields:
+          - label: Campaigns
+            name: items
+            widget: list
+            summary: "{{when}} {{place}}"
+            fields:
+              - {label: "Dates", name: when, widget: string}
+              - {label: "Location", name: place, widget: string}
+              - {label: "Details", name: details, widget: text, required: false}
+      - label: Projects
+        name: projects
+        file: src/_data/projects.json
+        format: json
+        fields:
+          - label: Projects
+            name: items
+            widget: list
+            summary: "{{period}} {{title}}"
+            fields:
+              - {label: "Period", name: period, widget: string}
+              - {label: "Title", name: title, widget: string}
+              - {label: "Funding agency", name: funder, widget: string, required: false}
+              - {label: "Description", name: description, widget: text, required: false}
+      - label: Students and collaborations
+        name: students
+        file: src/_data/students.json
+        format: json
+        fields:
+          - label: People
+            name: items
+            widget: list
+            summary: "{{name}}"
+            fields:
+              - {label: "Year", name: year, widget: string}
+              - {label: "Name", name: name, widget: string}
+              - {label: "Level / role (e.g. M.Sc. student)", name: level, widget: string, required: false}
+              - {label: "Topic", name: topic, widget: text, required: false}
+      - label: Contact and site details
+        name: site
+        file: src/_data/site.json
+        format: json
+        fields:
+          - {label: "Site name", name: name, widget: string}
+          - {label: "Tagline", name: tagline, widget: string}
+          - {label: "Short description (for Google)", name: description, widget: text}
+          - {label: "Footer text", name: footer, widget: text}
+          - {label: "Google Scholar link", name: scholar, widget: string}
+          - {label: "ORCID link", name: orcid, widget: string}
+          - {label: "ORCID id", name: orcid_id, widget: string}
+          - {label: "LinkedIn link", name: linkedin, widget: string}
+          - {label: "Email addresses", name: emails, widget: list, field: {label: "Email", name: email, widget: string}}
+          - {label: "Address (one line per row)", name: address, widget: text}
+          - {label: "Menu (do not change)", name: menu, widget: hidden}

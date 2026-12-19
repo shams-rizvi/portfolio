@@ -1,0 +1,33 @@
+---
+layout: base.njk
+permalink: /fieldwork/
+title: Geological Field Work
+description: Field geology, UAV hyperspectral mapping, bauxite exploration and hydrogeological surveys.
+---
+<section class="pagehead"><div class="wrap"><h1>Geological Field Work</h1><p>Mapping, sampling and surveys on the ground</p></div></section>
+<div class="wrap">
+<section>
+  <h2>Field expertise</h2>
+  <ul class="cols">
+    {%- for e in expertise.items %}<li>{{ e.text }}</li>{% endfor %}
+  </ul>
+</section>
+<section>
+  <h2>Photos from the field</h2>
+  <div class="gallery">
+    {%- for p in photos.items %}
+    <figure><a href="{{ p.image | url }}"><img src="{{ p.image | url }}" alt="{{ p.caption }}" loading="lazy"></a><figcaption>{{ p.caption }}</figcaption></figure>
+    {%- endfor %}
+  </div>
+</section>
+<section>
+  <h2>Field campaigns</h2>
+  {% if campaigns.items | length %}
+  <table class="tl">
+    {%- for c in campaigns.items %}
+    <tr><td>{{ c.when }}</td><td><strong>{{ c.place }}</strong>{% if c.details %}<br>{{ c.details }}{% endif %}</td></tr>
+    {%- endfor %}
+  </table>
+  {% else %}<p class="empty">Field campaigns will be listed here soon.</p>{% endif %}
+</section>
+</div>

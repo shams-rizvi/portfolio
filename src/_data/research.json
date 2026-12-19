@@ -1,0 +1,17 @@
+{
+  "features": [
+    {"tag": "Current", "title": "Bauxite exploration with hyperspectral remote sensing", "image": "/images/uav-hyperspectral.jpg", "alt": "UAV with hyperspectral sensor being prepared for a survey", "text": "At NRSC-ISRO I work on hyperspectral remote sensing to locate hidden ore deposits in a subtropical highland. UAV drone mapping bridges satellite and ground-level data to produce detailed mineral prospectivity maps for targeted drilling and responsible resource extraction. The project also involves an AI-powered heterogeneous robotic system."},
+    {"tag": "Doctoral work", "title": "Water quality, health and groundwater in semi-arid regions", "image": "/images/outcrop-study.jpg", "alt": "Examining a rock outcrop in the field", "text": "My PhD (Central University of Karnataka, 2014–2019) addressed surface-water and groundwater management in a semi-arid region. It covered water quality issues and their health impact, with suggestions and recommendations to protect people from waterborne toxins such as fluoride and nitrate contamination and microbiological pollution of drinking water."},
+    {"tag": "Geophysics & isotopes", "title": "Groundwater exploration and isotope hydrology", "image": "/images/granite-dyke.jpg", "alt": "Standing beside a dyke cutting through granite", "text": "One-dimensional geophysical (vertical electrical sounding) investigations to explore groundwater resources and support their management, including characterisation of geo-electrical layers in basaltic terrain, together with generation of a Local Meteoric Water Line from water isotope data."}
+  ],
+  "themes": [
+    {"text": "Groundwater potential zones and hypsometric analysis from SRTM data"},
+    {"text": "Flood susceptibility mapping (AHP and GIS)"},
+    {"text": "Groundwater conservation site identification (RS & GIS)"},
+    {"text": "Land use / land cover change detection"},
+    {"text": "Glacier recession in the Uttarakhand Himalaya"},
+    {"text": "Drought vulnerability under climate change"},
+    {"text": "SARS-CoV-2 in water and the environment"},
+    {"text": "Urban water resources and megacity contamination"}
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "hero_title": "Finding what lies beneath, responsibly.",
+  "hero_text": "Hyperspectral remote sensing, UAV mapping and hydrogeology for mineral exploration and safe water.",
+  "intro": "I am **Dr. Syed Shams Ahmad Rizvi**, Project Scientist-I in the Geosciences Group of the National Remote Sensing Centre (NRSC), Department of Space, Indian Space Research Organisation (ISRO), Hyderabad. My work spans mineral exploration with hyperspectral remote sensing and the study of groundwater and surface-water quality.\n\nI am working on hyperspectral remote sensing to locate hidden ore deposits in a subtropical highland. I use UAV drone mapping to connect satellite and ground-level data, creating detailed mineral prospectivity maps for targeted drilling and responsible resource extraction.",
+  "profile": [
+    {"label": "PhD", "text": "Geology, Central University of Karnataka (2019)"},
+    {"label": "Now", "text": "Project Scientist-I, NRSC–ISRO"},
+    {"label": "Before", "text": "Teaching Faculty, Central University of Karnataka (2021–2025)"}
+  ],
+  "areas": [
+    {"title": "Hyperspectral Remote Sensing", "text": "Bauxite exploration using hyperspectral imaging from UAV platforms and an AI-powered heterogeneous robotic system."},
+    {"title": "Mineral Exploration", "text": "Mineral prospectivity mapping that links satellite, drone and ground data to guide targeted drilling."},
+    {"title": "Hydrogeology & Water Quality", "text": "Groundwater chemistry, contamination and health risk, and sustainable water management in semi-arid regions."},
+    {"title": "Hydro-geophysics", "text": "One-dimensional geophysical (VES) investigations to explore groundwater resources."},
+    {"title": "Isotope Hydrology", "text": "Stable water isotopes and generation of Local Meteoric Water Lines."},
+    {"title": "GIS & Geospatial Analysis", "text": "Groundwater potential, flood susceptibility, land use / land cover and glacier recession studies."}
+  ]
+}

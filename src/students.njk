@@ -1,0 +1,18 @@
+---
+layout: base.njk
+permalink: /students/
+title: Students & Collaborations
+description: Research students and collaborators.
+---
+<section class="pagehead"><div class="wrap"><h1>Students &amp; Collaborations</h1><p>Research group, students and collaborators</p></div></section>
+<div class="wrap">
+{% if students.items | length %}
+<section>
+  <table class="tl">
+    {%- for s in students.items %}
+    <tr><td>{{ s.year }}</td><td><strong>{{ s.name }}</strong>{% if s.level %}, {{ s.level }}{% endif %}{% if s.topic %}<br>{{ s.topic }}{% endif %}</td></tr>
+    {%- endfor %}
+  </table>
+</section>
+{% else %}<p class="empty">Students and collaborators will be listed here soon.</p>{% endif %}
+</div>

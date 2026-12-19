@@ -1,0 +1,44 @@
+---
+layout: base.njk
+permalink: /academics/
+title: Academics
+description: Education, teaching, training and awards of Dr. Syed Shams Ahmad Rizvi.
+---
+<section class="pagehead"><div class="wrap"><h1>Academics</h1><p>Education, teaching and training</p></div></section>
+<div class="wrap">
+<section>
+  <h2>Education</h2>
+  <table class="tl">
+    {%- for e in education.items %}
+    <tr><td>{{ e.when }}</td><td><strong>{{ e.title }}</strong><br>{{ e.place }}</td></tr>
+    {%- endfor %}
+  </table>
+</section>
+
+<section>
+  <h2>Teaching &amp; supervision</h2>
+  <table class="tl">
+    {%- for e in experience.items %}{% if e.teaching %}
+    <tr><td>{{ e.when }}</td><td><strong>{{ e.title }}</strong>, {{ e.place }}{% if e.details %}<br>{{ e.details }}{% endif %}</td></tr>
+    {%- endif %}{% endfor %}
+  </table>
+  <h3>Courses taught</h3>
+  {% if courses.items | length %}
+  <ul class="plain">{%- for c in courses.items %}<li>{{ c.text }}</li>{% endfor %}</ul>
+  {% else %}<p class="empty">Courses will be listed here soon.</p>{% endif %}
+</section>
+
+<section>
+  <h2>Training programmes &amp; refresher courses</h2>
+  <ul class="plain">
+    {%- for t in training.items %}<li><strong>{{ t.title }}</strong>, {{ t.details }}</li>{% endfor %}
+  </ul>
+</section>
+
+<section>
+  <h2>Awards, talks &amp; membership</h2>
+  <ul class="plain">
+    {%- for a in awards.items %}<li>{{ a.text | mdi | safe }}</li>{% endfor %}
+  </ul>
+</section>
+</div>
