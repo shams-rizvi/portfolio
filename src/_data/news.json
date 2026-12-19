@@ -1,6 +1,20 @@
-{"items": [
-  {"date": "Oct 2025", "text": "Joined the Geosciences Group, NRSC-ISRO, Hyderabad as Project Scientist-I."},
-  {"date": "Jul 2026", "text": "Completed the Hyperspectral Remote Sensing training programme at NRSC, ISRO."},
-  {"date": "Sep 2026", "text": "Invited speaker at an International Webinar, NCEMP, University of Allahabad: *Application of Remote Sensing in Geosciences: From Multispectral Reconnaissance to Hyperspectral and UAV Integration*."},
-  {"date": "2026", "text": "Three research articles published in *Discover Geoscience* (Springer Nature)."}
-]}
+{
+  "items": [
+    {
+      "date": "Oct 2025 TEST",
+      "text": "Joined the Geosciences Group, NRSC-ISRO, Hyderabad as Project Scientist-I."
+    },
+    {
+      "date": "Jul 2026",
+      "text": "Completed the Hyperspectral Remote Sensing training programme at NRSC, ISRO."
+    },
+    {
+      "date": "Sep 2026",
+      "text": "Invited speaker at an International Webinar, NCEMP, University of Allahabad: *Application of Remote Sensing in Geosciences: From Multispectral Reconnaissance to Hyperspectral and UAV Integration*."
+    },
+    {
+      "date": "2026",
+      "text": "Three research articles published in *Discover Geoscience* (Springer Nature)."
+    }
+  ]
+}
