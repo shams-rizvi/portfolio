@@ -8,8 +8,8 @@ backend:
 media_folder: src/images
 public_folder: /images
 
-site_url: https://shams-rizvi.github.io/portfolio/
-display_url: https://shams-rizvi.github.io/portfolio/
+site_url: https://shamsrizvi.com/
+display_url: https://shamsrizvi.com/
 
 collections:
   - label: Pages and lists

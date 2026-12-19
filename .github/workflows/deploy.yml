@@ -22,8 +22,8 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
-          # Project page (user.github.io/repo): "/repo/". Custom domain or user.github.io repo: "/"
-          PATH_PREFIX: /${{ github.event.repository.name }}/
+          # Custom domain (shamsrizvi.com) is served from the root, so no path prefix.
+          PATH_PREFIX: /
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
