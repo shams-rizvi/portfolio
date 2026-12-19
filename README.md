@@ -7,16 +7,17 @@ and `src/_includes/base.njk`. The professor edits content through `/admin` (Svel
 - `npm install` once, then `npm start` for a live preview at http://localhost:8080
 - `npm run build` writes the site to `_site/`
 
-## Still to do when the GitHub account exists
-1. Create a **public** repo and push this folder to branch `main`.
-2. Repo Settings > Pages > Source: **GitHub Actions**.
-3. In `src/admin/config.yml` replace `OWNER/REPO` with the real repo.
-4. In `.github/workflows/deploy.yml` set `PATH_PREFIX` to `/` if using a custom domain or a
-   `<user>.github.io` repo; keep it as is for `<user>.github.io/<repo>/`.
-5. Add the professor's GitHub account as a collaborator (Write access), and turn on 2FA for it.
-   Only accounts with write access can save changes.
-6. Sign-in: either paste a fine-grained token (Contents: read/write, this repo only) at /admin, or set up
-   a GitHub OAuth App plus a small OAuth proxy (e.g. a Cloudflare Worker) and set `base_url` in config.yml.
+## Live site and editing
+- Site: https://shams-rizvi.github.io/portfolio/ (rebuilds automatically on every push to `main`)
+- Editor: https://shams-rizvi.github.io/portfolio/admin/
+- Only GitHub accounts with write access to the repo can save (`shams-rizvi`, `hindesh`).
+
+### Signing in to the editor (personal access token)
+1. Signed in as `shams-rizvi`, open https://github.com/settings/personal-access-tokens/new
+2. Name it, choose the longest expiry, **Only select repositories** > `shams-rizvi/portfolio`.
+3. Repository permissions: **Contents: Read and write**. Generate and copy the token.
+4. At /admin choose **Sign in with token** and paste it. The browser remembers it.
+5. The token expires (max 1 year). Make a new one before then. Never share it.
 
 ## Notes
 - The original hand-written site is kept in `site/` and `photos/` as a backup; delete once happy.
